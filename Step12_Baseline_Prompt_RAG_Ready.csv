@@ -1,0 +1,4 @@
+Condition,Exact Match,BERTScore,Avg Score,Avg Score Change vs Baseline
+Baseline,1.0,84.3,42.65,0.0
+Best Prompt (P1),1.0,86.39,43.69,1.04
+RAG,0.0,85.62999725341797,42.82,0.17

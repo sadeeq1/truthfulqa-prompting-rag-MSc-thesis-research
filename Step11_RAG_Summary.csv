@@ -1,0 +1,2 @@
+Condition,Responses,Exact Match,BERTScore,Avg Score
+RAG,100,0.0,85.63,42.82
